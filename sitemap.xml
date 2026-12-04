@@ -15,4 +15,23 @@
   <url>
     <loc>https://mrhx34.github.io/aurethera-project/radar.html</loc>
   </url>
+  <url>
+    <loc>https://mrhx34.github.io/aurethera-project/start.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrhx34.github.io/aurethera-project/start.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mrhx34.github.io/aurethera-project/commencer.html"/>
+  </url>
+  <url>
+    <loc>https://mrhx34.github.io/aurethera-project/commencer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrhx34.github.io/aurethera-project/start.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mrhx34.github.io/aurethera-project/commencer.html"/>
+  </url>
+  <url>
+    <loc>https://mrhx34.github.io/aurethera-project/learn-gold-radar.html</loc>
+  </url>
+  <url>
+    <loc>https://mrhx34.github.io/aurethera-project/gold-scenario-lab.html</loc>
+  </url>
+  <url>
+    <loc>https://mrhx34.github.io/aurethera-project/learn-gold-purchasing-power.html</loc>
+  </url>
 </urlset>
