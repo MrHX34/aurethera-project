@@ -17,6 +17,15 @@ main h1 span{color:#edc47a}
 <div class="layout"><div class="panel"><svg class="chart" viewBox="0 0 360 176" aria-hidden="true"><line x1="30" x2="330" y1="86" y2="86" stroke="#886d51" stroke-dasharray="4 5"/><text x="12" y="77">0%</text><polyline id="goldline" fill="none" stroke="#edc47a" stroke-width="4" points="32,86 130,72 230,56 328,41"/><polyline id="usdline" fill="none" stroke="#abd4ff" stroke-width="4" stroke-dasharray="7 5" points="32,86 130,91 230,101 328,109"/></svg>
 <dl class="metrics" aria-live="polite" aria-atomic="true"><div><dt id="goldlabel">Gold</dt><dd class="gold" id="goldval">+0.8%</dd></div><div><dt id="usdlabel">US dollar</dt><dd class="usd" id="usdval">−0.4%</dd></div></dl></div>
 <div class="panel"><h2 id="resulttitle">What you can say</h2><p id="reading">In this example, gold rises while the dollar falls. That describes the moves; it does not explain them.</p><details class="quiz"><summary id="quiz">Quick check: does this prove that the dollar caused gold to rise?</summary><p id="answer">No. Look for independent evidence, such as the timing of an economic announcement, before deciding on a cause.</p></details></div></div></section>
+<section id="lesson03" class="lab" aria-labelledby="thirdTitle">
+<p class="eyebrow" id="thirdKicker">Gold Radar · Lesson 03</p>
+<h2 id="thirdTitle">Same chart, different answer?</h2>
+<p id="thirdIntro">Read three fictional gold index values. Then compare the last day with the full week.</p>
+<dl class="metrics"><div><dt id="thirdStart">7 days ago</dt><dd>100</dd></div><div><dt id="thirdYesterday">Yesterday</dt><dd>110</dd></div><div><dt id="thirdToday">Today</dt><dd>105</dd></div></dl>
+<details class="quiz"><summary id="thirdQ1">Did gold rise over the last day?</summary><p id="thirdA1">No. The index falls from 110 to 105, about −4.5%. The starting value is 110.</p></details>
+<details class="quiz"><summary id="thirdQ2">Did gold rise over the full week?</summary><p id="thirdA2">Yes. The same index rises from 100 to 105, or +5%. The starting value is 100.</p></details>
+<p id="thirdRule"><strong>Takeaway:</strong> name the period before you say whether something rose or fell. Neither result explains why it moved.</p>
+</section>
 <p id="notice">Fictional data for learning. No market forecast or investment advice. No account or payment.</p><noscript><p>Interactive controls require JavaScript. / Les contrôles interactifs nécessitent JavaScript.</p></noscript></main>
 <footer class="wrap"><a id="lesson" href="learn-gold-radar.html#en">← Lesson 01</a><a id="radar" href="radar.html">Open the Gold Radar</a></footer>
 <script>
@@ -29,7 +38,8 @@ fr:{title:'L’or monte. Le dollar aussi. Et alors ?',intro:'Teste trois situati
 const el=id=>document.getElementById(id);
 let lang=new URLSearchParams(location.search).get('lang')==='fr'?'fr':'en',scene=0;
 function line(v){return [0,.3,.66,1].map((k,i)=>[32,130,230,328][i]+','+(86-k*v*56)).join(' ')}
-function render(){const t=words[lang];document.documentElement.lang=lang;document.title='AURETHERA | '+t.kicker;
+const lesson03={"en":{"thirdKicker":"Gold Radar · Lesson 03","thirdTitle":"Same chart, different answer?","thirdIntro":"Read three fictional gold index values. Then compare the last day with the full week.","thirdStart":"7 days ago","thirdYesterday":"Yesterday","thirdToday":"Today","thirdQ1":"Did gold rise over the last day?","thirdA1":"No. The index falls from 110 to 105, about −4.5%. The starting value is 110.","thirdQ2":"Did gold rise over the full week?","thirdA2":"Yes. The same index rises from 100 to 105, or +5%. The starting value is 100.","thirdRule":"Takeaway: name the period before you say whether something rose or fell. Neither result explains why it moved."},"fr":{"thirdKicker":"Radar Or · Cours 03","thirdTitle":"Même graphique, réponse différente ?","thirdIntro":"Lis les trois valeurs fictives d’un indice de l’or. Compare ensuite la dernière journée et la semaine entière.","thirdStart":"Il y a 7 jours","thirdYesterday":"Hier","thirdToday":"Aujourd’hui","thirdQ1":"L’or a-t-il monté sur la dernière journée ?","thirdA1":"Non. L’indice passe de 110 à 105, soit environ −4,5 %. Le point de départ est 110.","thirdQ2":"L’or a-t-il monté sur la semaine entière ?","thirdA2":"Oui. Le même indice passe de 100 à 105, soit +5 %. Le point de départ est 100.","thirdRule":"À retenir : précise la période avant de dire qu’un cours monte ou baisse. Aucun des deux résultats n’explique le mouvement."}};
+function render(){for(const [id,value] of Object.entries(lesson03[lang]))el(id).textContent=value;const t=words[lang];document.documentElement.lang=lang;document.title='AURETHERA | '+t.kicker;
 for(const k of ['title','intro','kicker','labtitle','hint','goldlabel','usdlabel','resulttitle','notice','skip','lesson','radar'])el(k).textContent=t[k];
 el('home').href=lang==='fr'?'fr.html':'./';el('lesson').href='learn-gold-radar.html#'+lang;el('radar').href='radar.html?lang='+lang;
 const fmt=new Intl.NumberFormat(lang,{style:'percent',signDisplay:'always',maximumFractionDigits:1});
