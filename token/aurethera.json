@@ -1,0 +1,15 @@
+{
+  "name": "AURETHERA",
+  "symbol": "AURETHERA",
+  "description": "Jeton du projet AURETHERA.",
+  "image": "https://mrhx34.github.io/aurethera-project/token/aurethera.jpg",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://mrhx34.github.io/aurethera-project/token/aurethera.jpg",
+        "type": "image/jpeg"
+      }
+    ]
+  }
+}
